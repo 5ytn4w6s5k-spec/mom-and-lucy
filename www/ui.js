@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var P = window.Program, Store = window.Store;
-  var VERSION = '2026.12.25.6';      // written by firetv/publish.sh, never by hand
+  var VERSION = '2026.12.25.7';      // written by firetv/publish.sh, never by hand
   var app = document.getElementById('app'), modal = document.getElementById('modal');
   var S = P.newState();          // her saved progress
   var realS = null;              // set while previewing or practicing, so neither ever touches saved progress
